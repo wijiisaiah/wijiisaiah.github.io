@@ -1,45 +1,38 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <base href="/">
-    <title>Mazdis' SABPS</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="x-ua-compatible" content="ie-edge">
-
-    <!--<link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">-->
-    <!--<link rel="stylesheet" href="../styles.css">-->
-    <!--<link rel="stylesheet" href="../node_modules/font-awesome/css/font-awesome.min.css">-->
-    <!--<link rel="icon" href="favicon.ico">-->
-
-    <!-- Libraries -->
-    <!-- Polyfills for older browsers -->
-    <!--<script src="../node_modules/js-info-bubble/src/infobubble.js"></script>-->
-    <!--<script src="../node_modules/core-js/client/shim.min.js"></script>-->
-    <!--<script src="../node_modules/zone.js/dist/zone.js"></script>-->
-    <!--<script src="../node_modules/reflect-metadata/Reflect.js"></script>-->
-    <!--<script src="../node_modules/systemjs/dist/system.src.js"></script>-->
-
-    <!--<script src="../node_modules/jquery/dist/jquery.min.js"></script>-->
-    <!--<script src="../node_modules/tether/dist/js/tether.min.js"></script>-->
-    <!--<script src="../node_modules/bootstrap/dist/js/bootstrap.min.js"></script>-->
-
-    <!-- Google Maps API -->
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAkx7G0rJtQCSENHy-hDa9WA0WJx3Pq0IU" async defer></script>
-    <script type="text/javascript" src="https://developers.google.com/maps/documentation/javascript/examples/markerclusterer/markerclusterer.js"></script>
-
-    <!-- Stripe API -->
-    <script src="https://js.stripe.com/v3/"></script>
-
-    <!-- systemjs Config -->
-    <!--<script src="../systemjs.config.js"></script>-->
-    <!--<script>-->
-        <!--System.import('app').catch(function (err) { console.error(err); });-->
-    <!--</script>-->
-<link href="styles.2970958ba5a9fabd7c2d.bundle.css" rel="stylesheet"/></head>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isaiah</title>
+<meta name="description" content="Isaiah makes software.">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--sky:#dfe7e6;--ink:#16302f;--soft:#49615f;--far:#b3c5c4;--mid:#7d9a98;--near:#23484a;--link:#a63d1f}
+@media (prefers-color-scheme:dark){:root{--sky:#132324;--ink:#e6eeeb;--soft:#a3b7b4;--far:#1e3536;--mid:#2a4a4b;--near:#0d1819;--link:#f2997d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--near);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{width:min(100% - 2.5rem,44rem);margin-inline:auto}
+main{background:var(--sky);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-top:clamp(5rem,22vh,12rem)}
+h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(2.5rem,10vw,4.5rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 1rem}
+.lead{font-size:1.2rem;color:var(--soft);max-width:32ch;margin:0}
+.hills{display:block;width:100%;height:clamp(150px,30vh,320px);margin-top:3rem}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:4px;border-radius:2px}
+</style>
+</head>
 <body>
-    <my-app>Loading, please wait...</my-app>
-<script type="text/javascript" src="inline.3531e28de5a937187138.bundle.js"></script><script type="text/javascript" src="scripts.18559e0ebceb732e5502.bundle.js"></script><script type="text/javascript" src="vendor.fe00e2e1db6d48e5ea2b.bundle.js"></script><script type="text/javascript" src="main.d90e12e356075aa3d811.bundle.js"></script></body>
-
+<main>
+  <div class="wrap">
+    <h1>Hi, I’m Isaiah.</h1>
+    <p class="lead">I make software. You can find my code on <a href="https://github.com/wijiisaiah">GitHub</a>.</p>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="var(--far)" d="M0 130 90 96 170 112 300 40 352 70 392 34 470 92 590 62 700 104 820 48 905 88 1010 60 1200 120V220H0Z"/>
+    <path fill="var(--mid)" d="M0 168 120 128 230 156 380 104 520 158 660 122 800 162 960 110 1090 150 1200 132V220H0Z"/>
+    <path fill="var(--near)" d="M0 196 160 176 340 194 520 170 720 196 900 174 1060 192 1200 178V220H0Z"/>
+  </svg>
+</main>
+</body>
 </html>
